@@ -29,8 +29,6 @@ source ~/.bashrc
 roslaunch roboteq_control roboteq.launch
 ```
 
-:rocket: That's it!
-
 This launch file can load different parameters such as:
  * port - Serial port (defaut: /dev/ttyUSB0)
  * config - Configuration file (Example in config file)
