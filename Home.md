@@ -38,6 +38,7 @@ This driver include a dynamic_reconfigure topics to dynamically update all param
 * [Topics](Topics)
 * [Services](Services)
 * [Params](Params)
+* [Diagnostic](diagnostic)
 
 ## Tutorial
 
