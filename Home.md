@@ -36,7 +36,6 @@ This launch file can load different parameters such as:
 This driver include a dynamic_reconfigure topics to dynamically update all parameters of your robot
 * [Dynamic reconfigure](dynamic_reconfigure)
 * [Topics](Topics)
-* [Services](Services)
 * [Params](Params)
 * [Diagnostic](diagnostic)
 
